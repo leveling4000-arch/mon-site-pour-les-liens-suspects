@@ -1,9 +1,12 @@
 const http = require("node:http");
-const fs = require("node:fs");
+const fs = require("node:fs/promises");
+const fsSync = require("node:fs");
 const path = require("node:path");
 const { isIP } = require("node:net");
 
-if (fs.existsSync(path.join(__dirname, ".env"))) {
+if (fsSync.existsSync(path.join(__dirname, ".env"))) {
+    process.loadEnvFile(path.join(__dirname, ".env"));
+}
     process.loadEnvFile(path.join(__dirname, ".env"));
 }
 
