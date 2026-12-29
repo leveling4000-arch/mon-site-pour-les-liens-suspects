@@ -3,9 +3,11 @@ const fs = require("node:fs/promises");
 const path = require("node:path");
 const { isIP } = require("node:net");
 
-process.loadEnvFile(path.join(__dirname, ".env"));
+if (fs.existsSync(path.join(__dirname, ".env"))) {
+    process.loadEnvFile(path.join(__dirname, ".env"));
+}
 
-const host = "127.0.0.1";
+const host = "0.0.0.0";
 const port = Number(process.env.PORT || 3000);
 const apiKey = process.env.VIRUSTOTAL_API_KEY;
 const virusTotalApi = "https://www.virustotal.com/api/v3";
