@@ -1,5 +1,5 @@
 const http = require("node:http");
-const fs = require("node:fs/promises");
+const fs = require("node:fs");
 const path = require("node:path");
 const { isIP } = require("node:net");
 
