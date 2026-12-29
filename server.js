@@ -219,5 +219,5 @@ server.listen(port, host, () => {
   } else {
     console.log("Clé VirusTotal chargée depuis l’environnement (valeur masquée).");
   }
-  console.log(`Vigie est disponible sur http://${host}:${port}`);
+  console.log(`Melea est disponible sur http://${host}:${port}`);
 });
