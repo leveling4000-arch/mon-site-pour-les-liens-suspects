@@ -1,0 +1,12 @@
+{
+  "name": "vigie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analyse de liens suspects avec VirusTotal",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

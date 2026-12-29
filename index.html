@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vérifiez les liens et les messages suspects avant de cliquer ou de répondre.">
+  <title>Vigie — Vérifier un lien ou un message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#accueil">Vigie</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#verifier">Vérifier</a></li>
+        <li><a href="#conseils">Conseils de sécurité</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="accueil">
+    <section aria-labelledby="titre-principal">
+      <p>Restez vigilant en ligne</p>
+      <h1 id="titre-principal">Un doute sur un lien ou un message&nbsp;?</h1>
+      <p>Vigie vous aide à repérer les signes qui peuvent indiquer une tentative d’arnaque. En cas de doute, ne cliquez pas et ne partagez aucune information personnelle.</p>
+      <a href="#verifier">Vérifier maintenant</a>
+    </section>
+
+    <section id="verifier" aria-labelledby="titre-verification">
+      <h2 id="titre-verification">Que souhaitez-vous vérifier&nbsp;?</h2>
+      <p>Collez un lien ou copiez le texte d’un message suspect ci-dessous.</p>
+
+      <form id="lien-form">
+        <fieldset>
+          <legend>Vérifier un lien</legend>
+          <label for="lien">Adresse du site (URL)</label>
+          <input type="url" id="lien" name="lien" placeholder="https://exemple.com" autocomplete="url" required>
+          <button type="button">Analyser le lien</button>
+        </fieldset>
+      </form>
+
+      <form id="message-form">
+        <fieldset>
+          <legend>Vérifier un message</legend>
+          <label for="message">Texte du message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Collez ici le message reçu…" maxlength="5000" required></textarea>
+          <button type="button">Analyser le message</button>
+        </fieldset>
+      </form>
+
+      <p class="privacy-note">Le texte du message reste dans votre navigateur. Les liens soumis, y compris ceux qu’il contient, sont envoyés à VirusTotal et peuvent être ajoutés à sa base de données publique. N’envoyez pas de lien confidentiel.</p>
+    </section>
+
+    <section id="resultat" aria-labelledby="titre-resultat" aria-live="polite">
+      <h2 id="titre-resultat">Résultat de l’analyse</h2>
+      <p id="analyse-status" role="status">Les résultats de vos vérifications s’afficheront ici.</p>
+      <ul id="analyse-details" class="analysis-results"></ul>
+    </section>
+
+    <section id="conseils" aria-labelledby="titre-conseils">
+      <h2 id="titre-conseils">Quelques réflexes utiles</h2>
+      <ul>
+        <li>Vérifiez attentivement l’adresse de l’expéditeur et le nom de domaine du lien.</li>
+        <li>Méfiez-vous des messages urgents qui réclament un paiement ou vos identifiants.</li>
+        <li>En cas de doute, contactez l’organisme par un numéro ou un site officiel que vous connaissez.</li>
+        <li>Ne transmettez jamais un code de connexion reçu par SMS ou par courriel.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Vigie — Un outil d’information. Une analyse ne garantit pas qu’un lien ou un message est sans danger.</p>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
