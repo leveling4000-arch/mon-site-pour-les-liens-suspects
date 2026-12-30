@@ -23,6 +23,48 @@ body {
   min-width: 320px;
   margin: 0;
   line-height: 1.6;
+  background:
+    radial-gradient(circle at 12% 20%, rgb(109 40 217 / 10%), transparent 22rem),
+    radial-gradient(circle at 88% 70%, rgb(155 104 232 / 10%), transparent 24rem),
+    #f8f6fc;
+  background-attachment: fixed;
+}
+
+body::before,
+body::after {
+  position: fixed;
+  z-index: -1;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 50%;
+  background: rgb(124 58 237 / 7%);
+  filter: blur(18px);
+  content: "";
+  pointer-events: none;
+  animation: float-glow 14s ease-in-out infinite alternate;
+}
+
+body::before {
+  top: 8%;
+  left: -9rem;
+}
+
+body::after {
+  right: -10rem;
+  bottom: 4%;
+  background: rgb(76 29 149 / 6%);
+  animation-duration: 18s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes float-glow {
+  from {
+    transform: translate3d(0, -1rem, 0) scale(0.95);
+  }
+
+  to {
+    transform: translate3d(2.5rem, 1.5rem, 0) scale(1.05);
+  }
 }
 
 a {
@@ -319,5 +361,10 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  body::before,
+  body::after {
+    animation: none;
   }
 }
