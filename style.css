@@ -53,6 +53,20 @@ header > a {
   text-decoration: none;
 }
 
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.brand img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 0.7rem;
+  box-shadow: 0 5px 14px rgb(76 29 149 / 18%);
+}
+
 nav ul {
   display: flex;
   gap: 1.5rem;
